@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_move_form_inherit_isy_capture" model="ir.ui.view">
+        <field name="name">account.move.form.innosynch.invoice.capture</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <field name="isy_capture_can_run" invisible="1"/>
+                <button name="action_isy_capture" type="object" string="Read with AI"
+                        icon="fa-magic" invisible="not isy_capture_can_run"
+                        groups="innosynch_ai.group_ai_user"/>
+            </xpath>
+            <xpath expr="//sheet" position="before">
+                <field name="isy_capture_state" invisible="1"/>
+                <div class="alert alert-info mb-0" role="status"
+                     invisible="isy_capture_state != 'queued'">
+                    The AI is reading this invoice. Reload the page in a moment.
+                </div>
+                <div class="alert alert-warning mb-0" role="alert"
+                     invisible="isy_capture_state != 'done' or not isy_capture_message or state != 'draft'">
+                    <strong>Please check:</strong>
+                    <field name="isy_capture_message" class="d-block" style="white-space: pre-line;"/>
+                </div>
+                <div class="alert alert-danger mb-0" role="alert"
+                     invisible="isy_capture_state != 'error' or state != 'draft'">
+                    <strong>The invoice could not be read.</strong>
+                    <field name="isy_capture_message" class="d-block" style="white-space: pre-line;"/>
+                    <button name="action_isy_capture" type="object" string="Try Again" class="btn-link p-0"
+                            invisible="not isy_capture_can_run" groups="innosynch_ai.group_ai_user"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_in_invoice_bill_tree_inherit_isy_capture" model="ir.ui.view">
+        <field name="name">account.move.list.innosynch.invoice.capture</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_in_invoice_bill_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//list" position="inside">
+                <field name="isy_capture_state" optional="show" widget="badge"
+                       decoration-info="isy_capture_state == 'queued'"
+                       decoration-success="isy_capture_state == 'done'"
+                       decoration-danger="isy_capture_state == 'error'"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_account_invoice_filter_inherit_isy_capture" model="ir.ui.view">
+        <field name="name">account.move.search.innosynch.invoice.capture</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_account_invoice_filter"/>
+        <field name="arch" type="xml">
+            <filter name="draft" position="before">
+                <filter name="isy_capture_check" string="Read by AI, to check"
+                        domain="[('isy_capture_state', 'in', ('done', 'error')), ('state', '=', 'draft')]"/>
+                <filter name="isy_capture_queued" string="Waiting for AI"
+                        domain="[('isy_capture_state', '=', 'queued')]"/>
+                <separator/>
+            </filter>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_isy_capture" model="ir.ui.view">
+        <field name="name">res.config.settings.form.innosynch.invoice.capture</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="innosynch_ai.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='innosynch_ai_features']" position="after">
+                <block title="Vendor Bills" name="innosynch_invoice_capture">
+                    <setting id="isy_capture_auto_setting"
+                             help="Upload a PDF or photo on the Vendor Bills page, or send it to the e-mail address of your purchase journal. E-invoices are always read by Odoo itself, without AI.">
+                        <field name="isy_capture_auto"/>
+                    </setting>
+                    <setting id="isy_capture_vendors_setting"
+                             help="Vendors are found by VAT number, IBAN or exact name.">
+                        <field name="isy_capture_create_vendors"/>
+                    </setting>
+                    <setting id="isy_capture_connection_setting" string="AI for Vendor Bills"
+                             help="Gemini, OpenAI and Claude read PDF files directly, including scans.">
+                        <field name="isy_ai_connection_invoice_id" placeholder="Default AI"
+                               options="{'no_create': True}"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -8,6 +8,7 @@ Open-source Odoo addons maintained by Innosynch. This repository groups independ
 |---|---|---|---|---|
 | **Innosynch AI Assistant** (`innosynch_ai`) | 19.0 | Generate and translate product text; summarize sales orders; draft customer e-mails; connect to hosted or self-hosted AI providers. | Sales (`sale_management`); Python `requests` | [Full module guide](innosynch_ai/README.md) |
 | **Innosynch Product Feeds** (`innosynch_product_feeds`) | 19.0 | Publish product catalogues for Google Merchant Center, Meta Shops, and other services using CSV or XML feeds. Includes pricing, taxes, stock, variants, languages, and feed diagnostics. | eCommerce (`website_sale`), Inventory (`stock`) | [Full module guide](innosynch_product_feeds/README.md) |
+| **Innosynch Invoice Capture** (`innosynch_invoice_capture`) | 19.0 | Turn vendor invoice PDFs and photos into draft bills. E-invoices (ZUGFeRD, Factur-X, XRechnung, Peppol) are read exactly and for free; other files are read by the AI of your choice. Matches vendor, taxes and bank account, and flags anything to check. | Invoicing (`account`), `account_edi_ubl_cii`, Innosynch AI Assistant (`innosynch_ai`) | [Full module guide](innosynch_invoice_capture/README.md) |
 
 Use each module's guide for its setup steps, settings, screenshots, troubleshooting, and developer notes. The module directories are the Odoo technical names; keep them unchanged when installing or packaging an addon.
 
@@ -21,7 +22,7 @@ git clone --branch 19.0 https://github.com/lamichhaneamrit/Innosynch_oddo_module
 
 Add the cloned repository directory to your Odoo `addons_path`, restart Odoo, update the Apps list, and install the addon you need. Odoo will require the dependencies listed in that addon's manifest. For Docker, mount the repository directory into the Odoo container and include the mounted path in `addons_path`.
 
-You can also install a single addon by copying its directory into an addons directory already on `addons_path`. For example, copy `innosynch_ai/` or `innosynch_product_feeds/` as a directory; the matching `__manifest__.py` should be directly inside it.
+You can also install a single addon by copying its directory into an addons directory already on `addons_path`. For example, copy `innosynch_ai/` or `innosynch_product_feeds/` as a directory; the matching `__manifest__.py` should be directly inside it. **Innosynch Invoice Capture** builds on **Innosynch AI Assistant**, so copy `innosynch_ai/` together with `innosynch_invoice_capture/`.
 
 ## Repository layout
 
@@ -35,6 +36,15 @@ You can also install a single addon by copying its directory into an addons dire
 │   ├── views/
 │   ├── wizard/
 │   ├── security/
+│   ├── tests/
+│   └── static/description/
+├── innosynch_invoice_capture/
+│   ├── __manifest__.py
+│   ├── README.md
+│   ├── data/
+│   ├── models/
+│   ├── views/
+│   ├── i18n/
 │   ├── tests/
 │   └── static/description/
 └── innosynch_product_feeds/

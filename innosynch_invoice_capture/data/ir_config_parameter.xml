@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="param_auto" model="ir.config_parameter">
+        <field name="key">innosynch_invoice_capture.auto</field>
+        <field name="value">True</field>
+    </record>
+    <record id="param_create_vendors" model="ir.config_parameter">
+        <field name="key">innosynch_invoice_capture.create_vendors</field>
+        <field name="value">True</field>
+    </record>
+</odoo>

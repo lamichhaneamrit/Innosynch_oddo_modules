@@ -1,0 +1,122 @@
+<section style="max-width:1100px;margin:0 auto;padding:32px 16px;font-family:Arial,Helvetica,sans-serif;color:#1f2937;">
+
+    <div style="text-align:center;padding:24px 0 8px;">
+        <h1 style="font-size:40px;font-weight:700;margin:0 0 12px;color:#4f46e5;">Innosynch Invoice Capture</h1>
+        <p style="font-size:20px;margin:0 0 20px;color:#374151;">
+            Upload a supplier invoice as PDF or photo. Odoo fills in the draft bill.
+            You check it and confirm.
+        </p>
+        <p style="margin:0 0 24px;">
+            <span style="display:inline-block;margin:4px;padding:6px 14px;border-radius:20px;background:#eef2ff;color:#3730a3;font-weight:600;">ZUGFeRD</span>
+            <span style="display:inline-block;margin:4px;padding:6px 14px;border-radius:20px;background:#eef2ff;color:#3730a3;font-weight:600;">Factur-X</span>
+            <span style="display:inline-block;margin:4px;padding:6px 14px;border-radius:20px;background:#eef2ff;color:#3730a3;font-weight:600;">XRechnung</span>
+            <span style="display:inline-block;margin:4px;padding:6px 14px;border-radius:20px;background:#eef2ff;color:#3730a3;font-weight:600;">PDF</span>
+            <span style="display:inline-block;margin:4px;padding:6px 14px;border-radius:20px;background:#eef2ff;color:#3730a3;font-weight:600;">Photos</span>
+            <span style="display:inline-block;margin:4px;padding:6px 14px;border-radius:20px;background:#eef2ff;color:#3730a3;font-weight:600;">Gemini, ChatGPT, Claude, Mistral, Ollama</span>
+        </p>
+        <p style="font-size:15px;color:#6b7280;margin:0;">
+            Free and open source (LGPL-3) &middot; Community and Enterprise &middot; You pay only your AI provider
+        </p>
+    </div>
+
+    <h2 style="font-size:28px;margin:48px 0 20px;text-align:center;">Two kinds of invoice, one upload</h2>
+    <table style="width:100%;border-collapse:separate;border-spacing:12px;">
+        <tr>
+            <td style="width:50%;vertical-align:top;padding:20px;border:1px solid #e5e7eb;border-radius:10px;">
+                <h3 style="margin:0 0 8px;font-size:18px;color:#4f46e5;">E-invoices: read exactly, without AI</h3>
+                ZUGFeRD and Factur-X look like normal PDFs but carry a hidden data file.
+                XRechnung and Peppol are only that data file. Odoo reads them itself:
+                exact, instant and free.
+            </td>
+            <td style="width:50%;vertical-align:top;padding:20px;border:1px solid #e5e7eb;border-radius:10px;">
+                <h3 style="margin:0 0 8px;font-size:18px;color:#4f46e5;">Everything else: read by your AI</h3>
+                Normal PDFs, scans and phone photos go to the AI you choose. Vendor, number, dates,
+                lines, VAT and bank account come back and fill the bill.
+            </td>
+        </tr>
+    </table>
+
+    <h2 style="font-size:28px;margin:48px 0 20px;text-align:center;">What makes it safe to use</h2>
+    <table style="width:100%;border-collapse:separate;border-spacing:12px;">
+        <tr>
+            <td style="width:33%;vertical-align:top;padding:18px;border:1px solid #e5e7eb;border-radius:10px;">
+                <h3 style="margin:0 0 8px;font-size:18px;color:#4f46e5;">Changed IBAN alert</h3>
+                A new IBAN on an invoice is never added to a known vendor. You get a warning to
+                confirm it by phone, because changed bank details are a classic invoice fraud.
+            </td>
+            <td style="width:33%;vertical-align:top;padding:18px;border:1px solid #e5e7eb;border-radius:10px;">
+                <h3 style="margin:0 0 8px;font-size:18px;color:#4f46e5;">Total check</h3>
+                If the bill in Odoo does not add up to the total printed on the invoice,
+                you see both amounts before you confirm.
+            </td>
+            <td style="width:33%;vertical-align:top;padding:18px;border:1px solid #e5e7eb;border-radius:10px;">
+                <h3 style="margin:0 0 8px;font-size:18px;color:#4f46e5;">The right VAT</h3>
+                Domestic, EU or export variant: chosen from the fiscal position and the vendor's
+                earlier bills. When it is unclear, you are asked.
+            </td>
+        </tr>
+    </table>
+
+    <h2 style="font-size:28px;margin:48px 0 20px;text-align:center;">Ready in 3 steps</h2>
+    <table style="width:100%;border-collapse:separate;border-spacing:12px;">
+        <tr>
+            <td style="width:33%;vertical-align:top;padding:18px;background:#f5f7ff;border-radius:10px;">
+                <div style="font-size:30px;font-weight:700;color:#4f46e5;">1</div>
+                Add an AI connection with your API key in <b>Settings &gt; Innosynch AI</b>.
+            </td>
+            <td style="width:33%;vertical-align:top;padding:18px;background:#f5f7ff;border-radius:10px;">
+                <div style="font-size:30px;font-weight:700;color:#4f46e5;">2</div>
+                Upload invoices on the <b>Vendor Bills</b> page, or e-mail them to your purchase journal.
+            </td>
+            <td style="width:33%;vertical-align:top;padding:18px;background:#f5f7ff;border-radius:10px;">
+                <div style="font-size:30px;font-weight:700;color:#4f46e5;">3</div>
+                Open the bill, read the yellow box if there is one, and confirm.
+            </td>
+        </tr>
+    </table>
+
+    <h2 style="font-size:28px;margin:48px 0 8px;text-align:center;">Screenshots</h2>
+
+    <h3 style="font-size:20px;margin:32px 0 8px;">Upload, and the AI reads it in the background</h3>
+    <img src="screenshots/02_reading.png" alt="Reading" style="width:100%;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.08);"/>
+
+    <h3 style="font-size:20px;margin:32px 0 8px;">The filled bill, next to the original</h3>
+    <p>New vendor with address, VAT number and IBAN. Five lines with 19 % and 7 % VAT. Total matches the invoice to the cent.</p>
+    <img src="screenshots/03_bill_read.png" alt="Bill read by AI" style="width:100%;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.08);"/>
+
+    <h3 style="font-size:20px;margin:32px 0 8px;">A changed IBAN is caught</h3>
+    <img src="screenshots/04_iban_warning.png" alt="IBAN warning" style="width:100%;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.08);"/>
+
+    <h3 style="font-size:20px;margin:32px 0 8px;">See at a glance what was read</h3>
+    <img src="screenshots/05_bills_list.png" alt="Bills list" style="width:100%;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.08);"/>
+
+    <h3 style="font-size:20px;margin:32px 0 8px;">Simple settings</h3>
+    <img src="screenshots/01_settings.png" alt="Settings" style="width:100%;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.08);"/>
+
+    <h2 style="font-size:28px;margin:48px 0 16px;text-align:center;">Good to know</h2>
+    <table style="width:100%;max-width:820px;margin:0 auto;border-collapse:collapse;font-size:15px;">
+        <tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;width:40%;"><b>Cost</b></td>
+            <td style="padding:8px;border-bottom:1px solid #e5e7eb;">A one-page invoice used about 1,000 input and 700 output tokens in our test with Gemini Flash.</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;"><b>Scans</b></td>
+            <td style="padding:8px;border-bottom:1px solid #e5e7eb;">Gemini, OpenAI and Claude read scanned PDFs. Mistral and self-hosted models read PDFs with text.</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;"><b>Busy provider</b></td>
+            <td style="padding:8px;border-bottom:1px solid #e5e7eb;">The bill stays in the queue and is tried again automatically.</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;"><b>Privacy</b></td>
+            <td style="padding:8px;border-bottom:1px solid #e5e7eb;">E-invoices never leave Odoo. Other files go only to the provider you chose. Use Mistral or a self-hosted model to stay in the EU.</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;"><b>Nothing automatic</b></td>
+            <td style="padding:8px;border-bottom:1px solid #e5e7eb;">Bills stay drafts until you confirm them.</td></tr>
+    </table>
+
+    <div style="margin:48px 0 0;padding:24px;border-radius:12px;background:linear-gradient(90deg,#14b8a6,#4f46e5);color:#ffffff;text-align:center;">
+        <h2 style="margin:0 0 8px;font-size:24px;color:#ffffff;">Need help with e-invoicing or your accounting setup?</h2>
+        <p style="margin:0;font-size:16px;">
+            Innosynch builds Odoo modules for companies across Europe.
+            <br/><a href="https://innosynch.com" style="color:#ffffff;font-weight:700;text-decoration:underline;">innosynch.com</a>
+        </p>
+    </div>
+
+    <p style="margin-top:32px;font-size:12px;color:#9ca3af;text-align:center;">
+        ZUGFeRD, Factur-X, XRechnung and Peppol are standards of their respective owners. Gemini, OpenAI, ChatGPT,
+        Claude, Mistral and Ollama are trademarks of their owners. This module is not affiliated with or endorsed by them.
+    </p>
+</section>

@@ -1,0 +1,327 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* innosynch_invoice_capture
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 10:20+0000\n"
+"PO-Revision-Date: 2026-12-11 10:20+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid ""
+"%s is a scanned PDF without text. The selected AI connection reads only text"
+" and photos. Choose a Gemini, OpenAI or Claude connection for vendor bills "
+"in Settings > Innosynch AI."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.view_move_form_inherit_isy_capture
+msgid "<strong>Please check:</strong>"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.view_move_form_inherit_isy_capture
+msgid "<strong>The invoice could not be read.</strong>"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.res_config_settings_view_form_isy_capture
+msgid "AI for Vendor Bills"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,help:innosynch_invoice_capture.field_res_config_settings__isy_ai_connection_invoice_id
+msgid ""
+"AI used to read vendor invoices. Gemini, OpenAI and Claude read PDF files "
+"directly, including scans. Mistral and other connections receive the text of"
+" the PDF and can read photos only with a vision model."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "Attach the invoice as PDF or photo (JPG, PNG) first."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,help:innosynch_invoice_capture.field_res_config_settings__isy_capture_auto
+msgid ""
+"Bills created from an uploaded file or from an e-mail to the purchase "
+"journal are read in the background. E-invoices are always read by Odoo "
+"itself."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_bank_statement_line__isy_capture_user_id
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_move__isy_capture_user_id
+msgid "Capture Requested By"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_bank_statement_line__isy_capture_attachment_id
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_move__isy_capture_attachment_id
+msgid "Captured File"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model,name:innosynch_invoice_capture.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_res_config_settings__isy_capture_create_vendors
+msgid "Create Unknown Vendors"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,help:innosynch_invoice_capture.field_res_config_settings__isy_capture_create_vendors
+msgid ""
+"Create a vendor with address, VAT number and bank account when no existing "
+"contact matches. Otherwise the vendor stays empty for you to choose."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.res_config_settings_view_form_isy_capture
+msgid "Default AI"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_move__display_name
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_innosynch_ai_log__display_name
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.res_config_settings_view_form_isy_capture
+msgid "Gemini, OpenAI and Claude read PDF files directly, including scans."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_move__id
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_innosynch_ai_log__id
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model,name:innosynch_invoice_capture.model_innosynch_ai_log
+msgid "Innosynch AI Usage Log"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.actions.server,name:innosynch_invoice_capture.ir_cron_capture_ir_actions_server
+msgid "Innosynch Invoice Capture: read waiting vendor bills"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "Invoice"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_bank_statement_line__isy_capture_state
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_move__isy_capture_state
+#: model:ir.model.fields.selection,name:innosynch_invoice_capture.selection__innosynch_ai_log__purpose__invoice
+msgid "Invoice Capture"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_bank_statement_line__isy_capture_message
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_move__isy_capture_message
+msgid "Invoice Capture Notes"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid ""
+"Invoice read from %(file)s. Please check the bill before you confirm it."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_bank_statement_line__isy_capture_attempts
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_move__isy_capture_attempts
+msgid "Isy Capture Attempts"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_bank_statement_line__isy_capture_can_run
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_account_move__isy_capture_can_run
+msgid "Isy Capture Can Run"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model,name:innosynch_invoice_capture.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid ""
+"Line %(line)s: no single purchase tax of %(rate)s%% found, please choose the"
+" tax."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "Line %s"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "New vendor created: %s. Please check its details."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "No invoice lines found on the document."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields.selection,name:innosynch_invoice_capture.selection__account_move__isy_capture_state__error
+msgid "Not read"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "Only draft vendor bills and refunds can be read."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_innosynch_ai_log__purpose
+msgid "Purpose"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_res_config_settings__isy_capture_auto
+msgid "Read New Vendor Bills Automatically"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields.selection,name:innosynch_invoice_capture.selection__account_move__isy_capture_state__done
+msgid "Read by AI"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.view_account_invoice_filter_inherit_isy_capture
+msgid "Read by AI, to check"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.view_move_form_inherit_isy_capture
+msgid "Read with AI"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "The AI answer was not an invoice: %s"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.view_move_form_inherit_isy_capture
+msgid "The AI is reading this invoice. Reload the page in a moment."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid ""
+"The IBAN on this invoice (%(iban)s) is not saved for %(vendor)s. Confirm it "
+"with the vendor by phone before you pay: changed bank details are a common "
+"invoice fraud."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "The VAT number %s on the invoice is not valid and was not saved."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid ""
+"The bill %s already has lines. Delete them first to read the invoice again."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "The file %s is empty."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid ""
+"The invoice is in %s, which is not active in Odoo. Activate the currency and"
+" correct the bill."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid ""
+"The invoice total is %(document)s, the bill in Odoo totals %(odoo)s. Check "
+"the lines and the VAT."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "The vendor could not be read. Please choose the vendor."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.view_move_form_inherit_isy_capture
+msgid "Try Again"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.res_config_settings_view_form_isy_capture
+msgid ""
+"Upload a PDF or photo in Accounting > Vendors > Bills, or send it to the "
+"e-mail alias of your purchase journal. E-invoices are always read by Odoo "
+"itself, without AI."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#. odoo-python
+#: code:addons/innosynch_invoice_capture/models/account_move.py:0
+msgid "Vendor \"%s\" was not found. Please choose or create the vendor."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields,field_description:innosynch_invoice_capture.field_res_config_settings__isy_ai_connection_invoice_id
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.res_config_settings_view_form_isy_capture
+msgid "Vendor Bills"
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.res_config_settings_view_form_isy_capture
+msgid "Vendors are found by VAT number, IBAN or exact name."
+msgstr ""
+
+#. module: innosynch_invoice_capture
+#: model:ir.model.fields.selection,name:innosynch_invoice_capture.selection__account_move__isy_capture_state__queued
+#: model_terms:ir.ui.view,arch_db:innosynch_invoice_capture.view_account_invoice_filter_inherit_isy_capture
+msgid "Waiting for AI"
+msgstr ""
